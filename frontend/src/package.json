@@ -14,7 +14,7 @@
     "@nuxtjs/supabase": "2.1.0",
     "@types/node": "^26.6.7",
     "nuxt": "^4.7.0",
-    "supabase": "^3.4.0"
+    "supabase": "^3.5.0"
   },
   "dependencies": {
     "web-push": "^4.0.0"
