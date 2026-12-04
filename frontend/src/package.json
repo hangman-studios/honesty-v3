@@ -13,7 +13,7 @@
     "@nuxt/devtools": "latest",
     "@nuxtjs/supabase": "2.1.0",
     "@types/node": "^26.6.11",
-    "nuxt": "^4.7.0",
+    "nuxt": "^4.7.1",
     "supabase": "^3.5.0"
   },
   "dependencies": {
