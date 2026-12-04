@@ -1,4 +1,4 @@
-FROM node:26.13
+FROM node:26.14
 
 ENV HOST=0.0.0.0
 
