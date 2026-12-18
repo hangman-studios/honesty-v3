@@ -486,10 +486,10 @@
   resolved "https://registry.yarnpkg.com/@dxup/unimport/-/unimport-0.1.2.tgz#a08e4039efe41c50d9c36fbb39d9976b88eefa68"
   integrity sha512-/B8YJGPzaYq1NbsQmwgP8EZqg40NpTw4ZB3suuI0TplbxKHeK94jeaawLmVhCv+YwUnOpiWEz9U6SeThku/8JQ==
 
-"@ecies/ciphers@^0.2.6":
-  version "0.2.6"
-  resolved "https://registry.yarnpkg.com/@ecies/ciphers/-/ciphers-0.2.6.tgz#e7cdc4688de3c224e03d479e3227bcece44cbeab"
-  integrity sha512-patgsRPKGkhhoBjETV4XxD0En4ui5fbX0hzayqI3M8tvNMGUoUvmyYAIWwlxBc1KX5cturfqByYdj5bYGRpN9g==
+"@ecies/ciphers@^0.2.7":
+  version "0.2.7"
+  resolved "https://registry.yarnpkg.com/@ecies/ciphers/-/ciphers-0.2.7.tgz#7564b9b1ca0a9ea57db9b996af916df1f901eb8d"
+  integrity sha512-gpl+Ipy9BY+MM9S9MGm9+DpvUIwdIaRDSJuDuV67ByLUxEocz/sLlxyX0keKOC1eFl9H0pAWdtMh1TlWs8J4/Q==
 
 "@esbuild/aix-ppc64@0.28.2":
   version "0.28.2"
@@ -755,10 +755,15 @@
   dependencies:
     "@noble/hashes" "1.8.0"
 
-"@noble/hashes@1.8.0", "@noble/hashes@^1.8.0":
+"@noble/hashes@1.8.0":
   version "1.8.0"
   resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-1.8.0.tgz#cee43d801fcef9644b11b8194857695acd5f815a"
   integrity sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==
+
+"@noble/hashes@^1.8.2":
+  version "1.8.2"
+  resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-1.8.2.tgz#70f1db669b395da9ecec989d080dcca2dedd3f7c"
+  integrity sha512-VikVyIydzTgljeRv24Tm3dC6OlUzV9maz6WNtXgNsXXqSWsLggZ5SiVRjnIOuPIscCxpV/8PszvRW2mpsVgKBA==
 
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
@@ -1536,45 +1541,45 @@
   dependencies:
     tslib "2.8.1"
 
-"@supabase/cli-darwin-arm64@3.5.0":
-  version "3.5.0"
-  resolved "https://registry.yarnpkg.com/@supabase/cli-darwin-arm64/-/cli-darwin-arm64-3.5.0.tgz#fc6f116cca2bf0d1034fd05b0c4a29a199d6672e"
-  integrity sha512-cEC9ImsEApiOZn+h3l1lQV/zP9IkQn8TPYRIaGp1ktumLOXYZ8LBszqQoBu0hDaRomzns+2JkwfBLgWrLoHI3w==
+"@supabase/cli-darwin-arm64@3.6.0":
+  version "3.6.0"
+  resolved "https://registry.yarnpkg.com/@supabase/cli-darwin-arm64/-/cli-darwin-arm64-3.6.0.tgz#817768a344e189cddaa2ef81becef0f535d927b1"
+  integrity sha512-LRby/UerxYMIeEo4gJoC92Bef9ed2UujUlRFRKDjyAL4po0+ssb/4n9pkumOCk9x4Tip4paeHR1etSric8EZhQ==
 
-"@supabase/cli-darwin-x64@3.5.0":
-  version "3.5.0"
-  resolved "https://registry.yarnpkg.com/@supabase/cli-darwin-x64/-/cli-darwin-x64-3.5.0.tgz#14b497010f76ef837f6faa6a3c9b501538152d91"
-  integrity sha512-ypX5J0G7i9AoAUb8c8v5f0tGEp0XFxog/wKhUeXjZkD4Bm7f2lTk8MGbK3f7sKT/g3QWyberIfWEoeRsxueUiw==
+"@supabase/cli-darwin-x64@3.6.0":
+  version "3.6.0"
+  resolved "https://registry.yarnpkg.com/@supabase/cli-darwin-x64/-/cli-darwin-x64-3.6.0.tgz#7118918d7ec1dbc43f2484cd4d06222955953c2b"
+  integrity sha512-5f1ZPSHvdxj9iYzzaA7LPj9oLsGZHTQwls1vH6nqOAOcaWL4096iCM0wZfQjo+1iJOL3RJWHx2dI/r1GT9JPlg==
 
-"@supabase/cli-linux-arm64-musl@3.5.0":
-  version "3.5.0"
-  resolved "https://registry.yarnpkg.com/@supabase/cli-linux-arm64-musl/-/cli-linux-arm64-musl-3.5.0.tgz#f65bcaa499af2432c2baa74b79651d63ec39eda9"
-  integrity sha512-qgVp0clcuz0qDwXIV+rqKrI9TZzfIKofOPSzC6C3uhGuuK/M+MSgtK8q9/DmUiA1pyfKAIjlZT60rbMgdHunQA==
+"@supabase/cli-linux-arm64-musl@3.6.0":
+  version "3.6.0"
+  resolved "https://registry.yarnpkg.com/@supabase/cli-linux-arm64-musl/-/cli-linux-arm64-musl-3.6.0.tgz#cea688036d93b309193568d77c3a46e6f1043880"
+  integrity sha512-2bpC4TsreL62L6hIsOw70jaJPSJOlKX7MKqTInhEYDsmPEEmRVsAzgy//C3F8+X77QE1fMrvK9xwo4AgipZSMQ==
 
-"@supabase/cli-linux-arm64@3.5.0":
-  version "3.5.0"
-  resolved "https://registry.yarnpkg.com/@supabase/cli-linux-arm64/-/cli-linux-arm64-3.5.0.tgz#035d58fd5f11041ad027cb43be3867f441700a23"
-  integrity sha512-Z2TYsr91brmJPqnGaraFKvV9irFCdqxwQ06fi6CR4m9m5ObMbOhPdy1o+sDfDxGZlufVbtGWLKjamJpI/lnvZg==
+"@supabase/cli-linux-arm64@3.6.0":
+  version "3.6.0"
+  resolved "https://registry.yarnpkg.com/@supabase/cli-linux-arm64/-/cli-linux-arm64-3.6.0.tgz#5dfaacf832a81adf04605d507ad26fd1f8d8d7c4"
+  integrity sha512-KGkesHJkPxr6/zP9+AIefG/nrHGO+gG44vMP8N/yq21K8/eucmNwYv8zWp/LsVCZUAP3qndaD3/SrgmZjFvK2g==
 
-"@supabase/cli-linux-x64-musl@3.5.0":
-  version "3.5.0"
-  resolved "https://registry.yarnpkg.com/@supabase/cli-linux-x64-musl/-/cli-linux-x64-musl-3.5.0.tgz#9631999cf6aebeb18663003fff92c3e26a78ef84"
-  integrity sha512-/y4UdVaDBRU7yETeGPCRm7tbufv066gbY91P+bfo8E0Tvf3+DkcDZNqY5/2gU2emkgd05vuCIZwh/2SrteLkGQ==
+"@supabase/cli-linux-x64-musl@3.6.0":
+  version "3.6.0"
+  resolved "https://registry.yarnpkg.com/@supabase/cli-linux-x64-musl/-/cli-linux-x64-musl-3.6.0.tgz#b5376885fa97656a7fa2371f7d94f63485d42b2b"
+  integrity sha512-amVh5/eFNuPBzaprpJprjPTQHGfpHKsNcJgycRH+X8O2SoNDISx4f07wLY2mNwF3RILCkLyUwBfN/QeO7hBMow==
 
-"@supabase/cli-linux-x64@3.5.0":
-  version "3.5.0"
-  resolved "https://registry.yarnpkg.com/@supabase/cli-linux-x64/-/cli-linux-x64-3.5.0.tgz#6da9400f363d4468c67184bb1bf837728569ddae"
-  integrity sha512-CtKVw0N6TcChxEzMig2n8VW4n5OTIesb8Drk4GWraTwF0qQ7xIv1ntpazMposrnZVF4FnKghOpE+4LSpOTnLUA==
+"@supabase/cli-linux-x64@3.6.0":
+  version "3.6.0"
+  resolved "https://registry.yarnpkg.com/@supabase/cli-linux-x64/-/cli-linux-x64-3.6.0.tgz#7e1c12e3ee0cdf34d65815bc1c95395d24196ecb"
+  integrity sha512-/At/BWXOj8WdUu8jISetZDCmds1pjHOO/45sA4pprXRBjxpQ5GEZoAvIVlsyV1P2aXYaql/iQcygc9gEa0drDQ==
 
-"@supabase/cli-windows-arm64@3.5.0":
-  version "3.5.0"
-  resolved "https://registry.yarnpkg.com/@supabase/cli-windows-arm64/-/cli-windows-arm64-3.5.0.tgz#1a8890b94aea07d7536728e3d8e6065e383fdfad"
-  integrity sha512-qbtoxhFV+LSzHQ1T6v79623blEI9lE0qPMvWAuibPFpievEegkRWMutqgTMJciTZ2wxYuWz+WOob8djTfaJ0uA==
+"@supabase/cli-windows-arm64@3.6.0":
+  version "3.6.0"
+  resolved "https://registry.yarnpkg.com/@supabase/cli-windows-arm64/-/cli-windows-arm64-3.6.0.tgz#c893207d185d916e2007dfabe1251dfc9202582d"
+  integrity sha512-GyVs+01UuegA+wNCRP0XAadCY5OXHt/Fbs6Xh5EJB78oiNWQSm76q5dY4idC62BcTdbKBuMyJImQOQbb8bwRxQ==
 
-"@supabase/cli-windows-x64@3.5.0":
-  version "3.5.0"
-  resolved "https://registry.yarnpkg.com/@supabase/cli-windows-x64/-/cli-windows-x64-3.5.0.tgz#9257880ecd8d8148b9d2e0b40a7ab3f4282685cb"
-  integrity sha512-eGo9tnvL3Fqihy8JfZYMAgyGjKJMqo84hT63+QN4RiwYaF04SD7l4RUrPf9TPozMWtRMvyrNHjb4EeWBv70C5g==
+"@supabase/cli-windows-x64@3.6.0":
+  version "3.6.0"
+  resolved "https://registry.yarnpkg.com/@supabase/cli-windows-x64/-/cli-windows-x64-3.6.0.tgz#ed41eff30862687df5a4a9bada004e0bea7a3718"
+  integrity sha512-BrBikpCrO1dChq+nBTVz/wMH1zumfWMbAQ/tZMvyrAAD9WGkkefckI0Bqjpy/WLimy/BfrAKrF5eKp7u2sKAnw==
 
 "@supabase/functions-js@2.118.0":
   version "2.118.0"
@@ -2535,15 +2540,15 @@ ecdsa-sig-formatter@1.0.11:
   dependencies:
     safe-buffer "^5.0.1"
 
-eciesjs@^0.5.0:
-  version "0.5.0"
-  resolved "https://registry.yarnpkg.com/eciesjs/-/eciesjs-0.5.0.tgz#01191700634ec0fdc0925053df3bc7e0359361c1"
-  integrity sha512-s0J9SEVYAEPg7J63GFMApLYzPH9VNIQIyC6s15JpnqVc0TqcKWdbgFlnAweEBRyMmko2dcs2sfC83Hj4J43tuA==
+eciesjs@^0.5.1:
+  version "0.5.2"
+  resolved "https://registry.yarnpkg.com/eciesjs/-/eciesjs-0.5.2.tgz#08d5fd35c223445810b946a06754a07e82bea469"
+  integrity sha512-47luqpTJOnt3Kw0ITbkdpujKjzFAuSFKkDBnP7nh5sFFdI8H1+aCd8kpautobjS4fEa1Mw/ekAVMKC1xhcTAAA==
   dependencies:
-    "@ecies/ciphers" "^0.2.6"
+    "@ecies/ciphers" "^0.2.7"
     "@noble/ciphers" "^1.3.0"
     "@noble/curves" "^1.9.7"
-    "@noble/hashes" "^1.8.0"
+    "@noble/hashes" "^1.8.2"
 
 ee-first@1.1.1:
   version "1.1.1"
@@ -3156,10 +3161,10 @@ jiti@^2.4.2, jiti@^2.6.1, jiti@^2.7.0:
   resolved "https://registry.yarnpkg.com/jiti/-/jiti-2.7.0.tgz#974228f2f4ca2bc21885a1797b45fea68e950c64"
   integrity sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==
 
-jose@^6.2.10:
-  version "6.2.12"
-  resolved "https://registry.yarnpkg.com/jose/-/jose-6.2.12.tgz#65663e146edd010b98ece83f81737d3aa95fd0d7"
-  integrity sha512-9NiFmJEex0sy2Dk58j2UGBSHgUs2ypF9eZSu4L6vjOX3Dp96Sw1F3uL+H+D1sx02jZZdzUT0HgvCy59CuvXcWw==
+jose@^6.2.19:
+  version "6.3.1"
+  resolved "https://registry.yarnpkg.com/jose/-/jose-6.3.1.tgz#3c46d409ff86f98dd90a33e0c33976f1199df2ef"
+  integrity sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg==
 
 js-tokens@^10.0.0:
   version "10.0.0"
@@ -4497,22 +4502,22 @@ structured-clone-es@^2.0.1:
   resolved "https://registry.yarnpkg.com/structured-clone-es/-/structured-clone-es-2.0.1.tgz#3c64f91a617a67d05266038d530130e872540bc6"
   integrity sha512-10ZL5r77LhknxlP1FBiCW+VdnuWOEFLdSS2SKtjyEV+L4qP1hUEIMIZW94LC3jKxRmT/Dj7KkD1mqh/IY6lhKQ==
 
-supabase@^3.5.0:
-  version "3.5.0"
-  resolved "https://registry.yarnpkg.com/supabase/-/supabase-3.5.0.tgz#1c63093a0e371326e38bc5ab39cb8f1812285c88"
-  integrity sha512-jYB6vOVw5NSOlW8Hs0jXzjfe6p5gbmd0JaTzerST+CKqocB+uOfeT+ftVNjS9h7ykMq3emH51ueoAfG6K8jKWA==
+supabase@^3.6.0:
+  version "3.6.0"
+  resolved "https://registry.yarnpkg.com/supabase/-/supabase-3.6.0.tgz#1f349bde9ddba32a9806d4d7660132bffb5f6386"
+  integrity sha512-xgIqd8Tpvmd3ixT+0nhSy9j5R5NHCC+Jyx8kghoLVhNZIpcJ2djgvVT+y/e3UxqJBl6HMu/BcMSGMXNbC+y07A==
   dependencies:
-    eciesjs "^0.5.0"
-    jose "^6.2.10"
+    eciesjs "^0.5.1"
+    jose "^6.2.19"
   optionalDependencies:
-    "@supabase/cli-darwin-arm64" "3.5.0"
-    "@supabase/cli-darwin-x64" "3.5.0"
-    "@supabase/cli-linux-arm64" "3.5.0"
-    "@supabase/cli-linux-arm64-musl" "3.5.0"
-    "@supabase/cli-linux-x64" "3.5.0"
-    "@supabase/cli-linux-x64-musl" "3.5.0"
-    "@supabase/cli-windows-arm64" "3.5.0"
-    "@supabase/cli-windows-x64" "3.5.0"
+    "@supabase/cli-darwin-arm64" "3.6.0"
+    "@supabase/cli-darwin-x64" "3.6.0"
+    "@supabase/cli-linux-arm64" "3.6.0"
+    "@supabase/cli-linux-arm64-musl" "3.6.0"
+    "@supabase/cli-linux-x64" "3.6.0"
+    "@supabase/cli-linux-x64-musl" "3.6.0"
+    "@supabase/cli-windows-arm64" "3.6.0"
+    "@supabase/cli-windows-x64" "3.6.0"
 
 supports-color@^10.0.0:
   version "10.0.0"
