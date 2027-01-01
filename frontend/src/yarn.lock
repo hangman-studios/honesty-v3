@@ -1037,13 +1037,13 @@
     ufo "^1.6.4"
     ultrahtml "^1.7.0"
 
-"@nuxtjs/supabase@2.2.1":
-  version "2.2.1"
-  resolved "https://registry.yarnpkg.com/@nuxtjs/supabase/-/supabase-2.2.1.tgz#a37dc4dfc2d71bc94b3a66ea01d79c1cfc6a148a"
-  integrity sha512-wNURc17Q3CFCDdHWKk6RLudQ+1mqKT9dq++HbLPpBTEaYTR1RTqyG50XlXn6UMdM4OTPymmNf8pOE1G+OCTSNA==
+"@nuxtjs/supabase@2.2.4":
+  version "2.2.4"
+  resolved "https://registry.yarnpkg.com/@nuxtjs/supabase/-/supabase-2.2.4.tgz#96b4e538839e7da33ddbd33402100defc64e9ef5"
+  integrity sha512-BdYYPBkGlM2IvbXPtC4WD/9/+lkO+1Zuk21gansmTfibYs258Gu7VQDpIxXKLqOtCIYUg6YxuVIqoA7A5JoWMg==
   dependencies:
     "@supabase/ssr" "^0.12.7"
-    "@supabase/supabase-js" "^2.120.1"
+    "@supabase/supabase-js" "^2.121.0"
     defu "^6.1.7"
     h3 "^1.15.11"
     pathe "^2.0.3"
@@ -1604,7 +1604,7 @@
     iceberg-js "^0.8.1"
     tslib "2.8.1"
 
-"@supabase/supabase-js@^2.120.1":
+"@supabase/supabase-js@^2.121.0":
   version "2.121.0"
   resolved "https://registry.yarnpkg.com/@supabase/supabase-js/-/supabase-js-2.121.0.tgz#2c2d520b9b28d37c10585bf160519e51a3726808"
   integrity sha512-SvsOszZwEBWk3UFlt8uaRcrKjPVnL56rj3qTEVk7FpoB4neJfZac4cc9yKSpvSeYamtJUAL23nkedcfzjAZavQ==
